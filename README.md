@@ -1,27 +1,88 @@
-<h1 align="center">Hi, I'm Hamail Iqbal</h1>
-<p align="center">BS Computer Science student · AI-assisted developer</p>
-<p align="center">Rahim Yar Khan, Pakistan</p>
-<p align="center"><img src="https://img.shields.io/badge/BS_Computer_Science-IUB-2563eb?style=flat-square" alt="BS Computer Science at IUB"> <img src="https://img.shields.io/badge/AI--assisted-development-0e7490?style=flat-square" alt="AI-assisted development"></p>
+<div align="center">
 
-## About me
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161822,100:3044EE&height=190&section=header&text=Hamail%20Iqbal&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20%2F%20Product%20Development%20%2F%20AI&descSize=15&descAlignY=62" alt="Hamail Iqbal — Computer Science, Product Development and AI" width="100%">
 
-I'm studying BS Computer Science at the Islamia University of Bahawalpur. I use AI-assisted development to turn ideas into useful apps and websites while learning more about how they work.
+**Turning ideas into useful digital products.**
 
-## Featured project
+BS Computer Science · Islamia University of Bahawalpur · Pakistan
 
-### Rozi Roti
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hamail-iqbal/)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_my_work-161822?style=for-the-badge&logo=github)](https://github.com/hamailiqbal2006?tab=repositories)
+
+</div>
+
+## 01 — About me
+
+I'm a computer science student exploring the intersection of software engineering, AI-assisted development and product design. I enjoy turning real-world problems into practical applications while learning the architecture, logic and design decisions behind them.
+
+My approach is to understand the problem first, give each product its own identity, build genuine functionality and improve through testing and feedback.
+
+## 02 — Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Rozi Roti](https://github.com/hamailiqbal2006/RoziRoti)
+
+**Local skills. Real opportunities.**
 
 A local services marketplace connecting Pakistani communities with skilled workers. Built for Aspire Hackathon 2026.
 
-[Explore the website](https://roziroti.pages.dev/) · [View the repository](https://github.com/hamailiqbal2006/RoziRoti)
+React · TypeScript · Supabase · Cloudflare
 
-## Interests
+[Live website](https://roziroti.pages.dev/) · [Source code](https://github.com/hamailiqbal2006/RoziRoti)
 
-- Building practical apps and websites
-- Exploring AI and learning through projects
-- Collaborating with others
-## Connect
+</td>
+<td width="50%" valign="top">
 
-I'm open to work, project collaboration and volunteering, including project help and social work.
+### [DevDNA](https://github.com/hamailiqbal2006/DevDNA)
 
-[LinkedIn](https://www.linkedin.com/in/hamail-iqbal/)
+**Think independently. Keep evolving.**
+
+A living knowledge base for AI-assisted development, original UI/UX, secure engineering, quality standards and continuous learning.
+
+Engineering · Design · AI workflows
+
+[Explore knowledge base](https://github.com/hamailiqbal2006/DevDNA)
+
+</td>
+</tr>
+</table>
+
+## 03 — Technologies & interests
+
+| Area | Tools and topics |
+| :--- | :--- |
+| Frontend | React, TypeScript, JavaScript, HTML, CSS |
+| Backend & data | Supabase, PostgreSQL, authentication, APIs |
+| Design | UI/UX, responsive interfaces, branding, GSAP |
+| Development | Git, GitHub, Vite, Cloudflare Pages |
+| Exploring | Applied AI, RAG, software architecture, security |
+
+## 04 — Development philosophy
+
+```text
+Understand the problem → Design with purpose → Build real functionality
+                       → Test and verify     → Learn and improve
+```
+
+I believe AI should support independent thinking, not replace it. Good software needs a distinct identity, reliable functionality, thoughtful engineering and a willingness to keep learning.
+
+## 05 — Activity
+
+[View contribution activity and repositories](https://github.com/hamailiqbal2006?tab=overview)
+
+## 06 — Let's connect
+
+Open to work opportunities, project collaboration, volunteering and learning alongside other developers.
+
+[LinkedIn](https://www.linkedin.com/in/hamail-iqbal/) · [GitHub](https://github.com/hamailiqbal2006)
+
+---
+
+<div align="center">
+
+**Build with purpose. Learn without limits.**
+
+</div>
