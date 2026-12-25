@@ -50,7 +50,15 @@ Engineering · Design · AI workflows
 </tr>
 </table>
 
-## 03 — Technologies & interests
+## 03 — Achievements & Milestones
+
+| Milestone | Achievement |
+| :--- | :--- |
+| **Team Leader** · Dec 2026 | Led the four-member Rozi Roti team at **Aspire Hackathon 2026**, building a local-services marketplace for Pakistani communities. [Team & project details](https://github.com/hamailiqbal2006/RoziRoti#team) |
+| **Product launch** · Dec 2026 | Helped deliver Rozi Roti's public MVP with English and Urdu interfaces, local worker discovery, private messaging and job management. [Explore the live product](https://roziroti.pages.dev/) · [Source](https://github.com/hamailiqbal2006/RoziRoti) |
+| **Developer knowledge base** · Dec 2026 | Established DevDNA as a collaborative, versioned knowledge base for AI-assisted development, original design, security, testing and continuous learning. [Explore DevDNA](https://github.com/hamailiqbal2006/DevDNA) |
+
+## 04 — Technologies & interests
 
 | Area | Tools and topics |
 | :--- | :--- |
@@ -60,7 +68,7 @@ Engineering · Design · AI workflows
 | Development | Git, GitHub, Vite, Cloudflare Pages |
 | Exploring | Applied AI, RAG, software architecture, security |
 
-## 04 — Development philosophy
+## 05 — Development philosophy
 
 ```text
 Understand the problem → Design with purpose → Build real functionality
@@ -69,11 +77,11 @@ Understand the problem → Design with purpose → Build real functionality
 
 I believe AI should support independent thinking, not replace it. Good software needs a distinct identity, reliable functionality, thoughtful engineering and a willingness to keep learning.
 
-## 05 — Activity
+## 06 — Activity
 
 [View contribution activity and repositories](https://github.com/hamailiqbal2006?tab=overview)
 
-## 06 — Let's connect
+## 07 — Let's connect
 
 Open to work opportunities, project collaboration, volunteering and learning alongside other developers.
 
