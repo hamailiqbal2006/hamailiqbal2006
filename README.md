@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:141418,100:65452A&amp;height=195&amp;section=header&amp;text=Hamail%20Iqbal&amp;fontSize=48&amp;fontColor=FFF1DE&amp;fontAlignY=39&amp;desc=VENI%20%E2%80%A2%20VIDI%20%E2%80%A2%20VICI&amp;descSize=18&amp;descAlignY=67&amp;animation=fadeIn" alt="Hamail Iqbal — Veni, vidi, vici" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101827,55:244C9C,100:4F46E5&amp;height=190&amp;section=header&amp;text=Hamail%20Iqbal&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Veni%2C%20vidi%2C%20vici.&amp;descSize=18&amp;descAlignY=59" alt="Hamail Iqbal — Veni, vidi, vici." width="100%">
 
-### Building software with purpose.
+### Building software around real problems.
 
-BS Computer Science · Product Development · IUB, Pakistan
+BS Computer Science · Islamia University of Bahawalpur · Pakistan
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamail-iqball/)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-161822?style=flat-square&logo=github)](https://github.com/hamailiqbal2006?tab=repositories)
@@ -112,6 +112,6 @@ I'm open to project collaborations, work opportunities, volunteering and learnin
 
 <div align="center">
 
-<sub>Veni, vidi, vici. — I came, I saw, I conquered.</sub>
+<sub>Build with purpose. Learn without limits.</sub>
 
 </div>
