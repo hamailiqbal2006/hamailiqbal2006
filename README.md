@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101827,55:244C9C,100:4F46E5&amp;height=190&amp;section=header&amp;text=Hamail%20Iqbal&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Computer%20Science%20%2F%20Product%20Development&amp;descSize=17&amp;descAlignY=59" alt="Hamail Iqbal — Computer Science and Product Development" width="100%">
+<img src="assets/profile-web-banner.png" alt="Hamail Iqbal — Computer Science and Product Development" width="100%">
 
 ### Building software around real problems.
 
