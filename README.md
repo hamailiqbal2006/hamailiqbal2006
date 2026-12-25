@@ -6,7 +6,7 @@
 
 BS Computer Science · Islamia University of Bahawalpur · Pakistan
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hamail-iqbal/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hamail-iqball/)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore_my_work-161822?style=for-the-badge&logo=github)](https://github.com/hamailiqbal2006?tab=repositories)
 
 </div>
@@ -85,7 +85,7 @@ I believe AI should support independent thinking, not replace it. Good software 
 
 Open to work opportunities, project collaboration, volunteering and learning alongside other developers.
 
-[LinkedIn](https://www.linkedin.com/in/hamail-iqbal/) · [GitHub](https://github.com/hamailiqbal2006)
+[LinkedIn](https://www.linkedin.com/in/hamail-iqball/) · [GitHub](https://github.com/hamailiqbal2006)
 
 ---
 
