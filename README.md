@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101827,55:244C9C,100:4F46E5&amp;height=190&amp;section=header&amp;text=Hamail%20Iqbal&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Veni%2C%20vidi%2C%20vici.&amp;descSize=18&amp;descAlignY=59" alt="Hamail Iqbal — Veni, vidi, vici." width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101827,55:244C9C,100:4F46E5&amp;height=190&amp;section=header&amp;text=Hamail%20Iqbal&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Computer%20Science%20%2F%20Product%20Development&amp;descSize=17&amp;descAlignY=59" alt="Hamail Iqbal — Computer Science and Product Development" width="100%">
 
 ### Building software around real problems.
 
